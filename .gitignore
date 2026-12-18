@@ -1,0 +1,20 @@
+# Private or environment-specific files
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
